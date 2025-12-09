@@ -1,0 +1,1 @@
+const String openWeatherApiKey = '2ab6a9fd4ba2a3cabe938f3a4124299f'; // ඔයාගේ key එක
